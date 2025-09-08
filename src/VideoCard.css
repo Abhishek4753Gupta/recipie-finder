@@ -1,0 +1,50 @@
+.box{
+    height: 350px;
+    width: 390px;
+    border-radius: 8px;
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid white;
+    
+}
+.box:hover{
+    background-color: rgba(255,255,255,0.15);
+    border: 1px solid yellow;
+}
+.image{
+    height: 210px;
+    width: 370px;
+    margin: 10px;
+    display: inline-block;
+} 
+.box-bottom{
+    width: 370px;
+    height: 100px;
+    margin: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+}
+.chanel{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    /* background-image: url("abd.jpeg");
+    background-size: cover; */
+}
+.title{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-left:10px;
+}
+.title .dull{
+    color: rgba(255,255,255,0.7);
+    font-size: 14px;
+}
+a{
+    text-decoration: none;
+}

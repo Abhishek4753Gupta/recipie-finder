@@ -1,0 +1,62 @@
+.app-container{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-direction: column;
+    gap: 20px;
+    width: 100vw;
+    height: 100vh;
+    background-image: url("image.jpg");
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.title{
+    font-family: cursive;
+    font-size: 100px;
+    color: white;
+}
+
+.recipie{
+   padding: 12px;
+   border: 2px solid white;
+   border-radius: 40px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+.recipie:hover{
+    border: 2px solid yellow;
+}
+.recipie input{
+    height: 58px;
+    width: 400px;
+    padding: 10px;
+    font-size: 40px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.104);
+    outline: none;
+    border : none;
+}
+.recipie i{
+    height: 60px;
+    color: white;
+    width: 60px;
+    padding: 10px;
+    border-radius: 50%;
+    font-size: 30px;
+}
+.dishes{
+    padding: 10px;
+    display: flex;
+    width: 850px;
+    background: transparent;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-left: 20px;
+    overflow: scroll;
+}
+.dishes::-webkit-scrollbar{
+    display: none;
+}
